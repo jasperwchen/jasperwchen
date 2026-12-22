@@ -31,10 +31,10 @@ I speak English, 中文 und ein bisschen Deutsch.
 
 <p align="center">
   <samp>
-    <a href="https://github.com/internetarchive/openlibrary/pull/14558">Open Library</a> ·
+    <a href="https://github.com/internetarchive/openlibrary/pulls?q=is%3Apr+author%3Ajasperwchen">Open Library</a> ·
     <a href="https://github.com/maplibre/maplibre-style-spec/pulls?q=is%3Apr+author%3Ajasperwchen">MapLibre</a> ·
-    <a href="https://github.com/mrdoob/three.js/pull/35644">three.js</a> ·
-    <a href="https://github.com/vimeo/psalm/pull/16854">Psalm</a> ·
+    <a href="https://github.com/mrdoob/three.js/pulls?q=is%3Apr+author%3Ajasperwchen">three.js</a> ·
+    <a href="https://github.com/vimeo/psalm/pulls?q=is%3Apr+author%3Ajasperwchen">Psalm</a> ·
     <a href="https://github.com/atlantachristianstudents/acswebapps/pulls?q=is%3Apr+author%3Ajasperwchen">ACS Web Apps</a>
   </samp>
 </p>
