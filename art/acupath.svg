@@ -1,0 +1,490 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 130" role="img">
+<title>AcuPath</title>
+<style>
+@keyframes step0{0%,5.0%{opacity:0}6.0%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step1{0%,7.1%{opacity:0}8.1%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step2{0%,9.2%{opacity:0}10.2%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step3{0%,11.3%{opacity:0}12.3%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step4{0%,13.4%{opacity:0}14.4%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step5{0%,15.5%{opacity:0}16.5%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step6{0%,17.6%{opacity:0}18.6%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step7{0%,19.7%{opacity:0}20.7%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step8{0%,21.8%{opacity:0}22.8%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step9{0%,23.9%{opacity:0}24.9%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step10{0%,26.0%{opacity:0}27.0%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step11{0%,28.1%{opacity:0}29.1%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step12{0%,30.2%{opacity:0}31.2%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step13{0%,32.3%{opacity:0}33.3%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step14{0%,34.4%{opacity:0}35.4%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step15{0%,36.5%{opacity:0}37.5%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step16{0%,38.6%{opacity:0}39.6%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step17{0%,40.7%{opacity:0}41.7%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step18{0%,42.8%{opacity:0}43.8%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step19{0%,44.9%{opacity:0}45.9%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step20{0%,47.0%{opacity:0}48.0%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step21{0%,49.1%{opacity:0}50.1%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step22{0%,51.2%{opacity:0}52.2%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step23{0%,53.3%{opacity:0}54.3%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step24{0%,55.4%{opacity:0}56.4%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step25{0%,57.5%{opacity:0}58.5%,77%{opacity:1}94%,100%{opacity:0}}
+@keyframes step26{0%,59.6%{opacity:0}60.6%,77%{opacity:1}94%,100%{opacity:0}}
+.walker{animation:walk 12s steps(1,end) infinite}
+@keyframes walk{0%{opacity:0}5.0%{opacity:1;transform:translate(0px,0px)}7.1%{opacity:1;transform:translate(10px,0px)}9.2%{opacity:1;transform:translate(20px,0px)}11.3%{opacity:1;transform:translate(30px,0px)}13.4%{opacity:1;transform:translate(40px,0px)}15.5%{opacity:1;transform:translate(40px,-10px)}17.6%{opacity:1;transform:translate(40px,-20px)}19.7%{opacity:1;transform:translate(50px,-20px)}21.8%{opacity:1;transform:translate(60px,-20px)}23.9%{opacity:1;transform:translate(70px,-20px)}26.0%{opacity:1;transform:translate(80px,-20px)}28.1%{opacity:1;transform:translate(90px,-20px)}30.2%{opacity:1;transform:translate(100px,-20px)}32.3%{opacity:1;transform:translate(110px,-20px)}34.4%{opacity:1;transform:translate(110px,-30px)}36.5%{opacity:1;transform:translate(110px,-40px)}38.6%{opacity:1;transform:translate(110px,-50px)}40.7%{opacity:1;transform:translate(120px,-50px)}42.8%{opacity:1;transform:translate(130px,-50px)}44.9%{opacity:1;transform:translate(140px,-50px)}47.0%{opacity:1;transform:translate(150px,-50px)}49.1%{opacity:1;transform:translate(160px,-50px)}51.2%{opacity:1;transform:translate(170px,-50px)}53.3%{opacity:1;transform:translate(180px,-50px)}55.4%{opacity:1;transform:translate(190px,-50px)}57.5%{opacity:1;transform:translate(190px,-40px)}59.6%{opacity:1;transform:translate(190px,-30px)}63%,100%{opacity:0}}
+
+.arrival{animation:arrival 12s ease-out infinite}
+@keyframes arrival{
+  0%,59.6%{opacity:0;r:3.2px}
+  61%{opacity:.8;r:3.2px}
+  74%,100%{opacity:0;r:10px}
+}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g fill="#8b949e" opacity=".22">
+<circle cx="5.0" cy="5.0" r="3.2"/>
+<circle cx="15.0" cy="5.0" r="3.2"/>
+<circle cx="25.0" cy="5.0" r="3.2"/>
+<circle cx="35.0" cy="5.0" r="3.2"/>
+<circle cx="45.0" cy="5.0" r="3.2"/>
+<circle cx="55.0" cy="5.0" r="3.2"/>
+<circle cx="65.0" cy="5.0" r="3.2"/>
+<circle cx="75.0" cy="5.0" r="3.2"/>
+<circle cx="85.0" cy="5.0" r="3.2"/>
+<circle cx="95.0" cy="5.0" r="3.2"/>
+<circle cx="105.0" cy="5.0" r="3.2"/>
+<circle cx="115.0" cy="5.0" r="3.2"/>
+<circle cx="125.0" cy="5.0" r="3.2"/>
+<circle cx="135.0" cy="5.0" r="3.2"/>
+<circle cx="145.0" cy="5.0" r="3.2"/>
+<circle cx="155.0" cy="5.0" r="3.2"/>
+<circle cx="165.0" cy="5.0" r="3.2"/>
+<circle cx="175.0" cy="5.0" r="3.2"/>
+<circle cx="185.0" cy="5.0" r="3.2"/>
+<circle cx="195.0" cy="5.0" r="3.2"/>
+<circle cx="205.0" cy="5.0" r="3.2"/>
+<circle cx="215.0" cy="5.0" r="3.2"/>
+<circle cx="225.0" cy="5.0" r="3.2"/>
+<circle cx="235.0" cy="5.0" r="3.2"/>
+<circle cx="245.0" cy="5.0" r="3.2"/>
+<circle cx="5.0" cy="15.0" r="3.2"/>
+<circle cx="15.0" cy="15.0" r="3.2"/>
+<circle cx="25.0" cy="15.0" r="3.2"/>
+<circle cx="35.0" cy="15.0" r="3.2"/>
+<circle cx="45.0" cy="15.0" r="3.2"/>
+<circle cx="55.0" cy="15.0" r="3.2"/>
+<circle cx="65.0" cy="15.0" r="3.2"/>
+<circle cx="75.0" cy="15.0" r="3.2"/>
+<circle cx="85.0" cy="15.0" r="3.2"/>
+<circle cx="95.0" cy="15.0" r="3.2"/>
+<circle cx="105.0" cy="15.0" r="3.2"/>
+<circle cx="115.0" cy="15.0" r="3.2"/>
+<circle cx="125.0" cy="15.0" r="3.2"/>
+<circle cx="135.0" cy="15.0" r="3.2"/>
+<circle cx="145.0" cy="15.0" r="3.2"/>
+<circle cx="155.0" cy="15.0" r="3.2"/>
+<circle cx="165.0" cy="15.0" r="3.2"/>
+<circle cx="175.0" cy="15.0" r="3.2"/>
+<circle cx="185.0" cy="15.0" r="3.2"/>
+<circle cx="195.0" cy="15.0" r="3.2"/>
+<circle cx="205.0" cy="15.0" r="3.2"/>
+<circle cx="215.0" cy="15.0" r="3.2"/>
+<circle cx="225.0" cy="15.0" r="3.2"/>
+<circle cx="235.0" cy="15.0" r="3.2"/>
+<circle cx="245.0" cy="15.0" r="3.2"/>
+<circle cx="5.0" cy="25.0" r="3.2"/>
+<circle cx="15.0" cy="25.0" r="3.2"/>
+<circle cx="25.0" cy="25.0" r="3.2"/>
+<circle cx="35.0" cy="25.0" r="3.2"/>
+<circle cx="45.0" cy="25.0" r="3.2"/>
+<circle cx="55.0" cy="25.0" r="3.2"/>
+<circle cx="65.0" cy="25.0" r="3.2"/>
+<circle cx="75.0" cy="25.0" r="3.2"/>
+<circle cx="85.0" cy="25.0" r="3.2"/>
+<circle cx="95.0" cy="25.0" r="3.2"/>
+<circle cx="105.0" cy="25.0" r="3.2"/>
+<circle cx="115.0" cy="25.0" r="3.2"/>
+<circle cx="125.0" cy="25.0" r="3.2"/>
+<circle cx="135.0" cy="25.0" r="3.2"/>
+<circle cx="145.0" cy="25.0" r="3.2"/>
+<circle cx="155.0" cy="25.0" r="3.2"/>
+<circle cx="165.0" cy="25.0" r="3.2"/>
+<circle cx="175.0" cy="25.0" r="3.2"/>
+<circle cx="185.0" cy="25.0" r="3.2"/>
+<circle cx="195.0" cy="25.0" r="3.2"/>
+<circle cx="205.0" cy="25.0" r="3.2"/>
+<circle cx="215.0" cy="25.0" r="3.2"/>
+<circle cx="225.0" cy="25.0" r="3.2"/>
+<circle cx="235.0" cy="25.0" r="3.2"/>
+<circle cx="245.0" cy="25.0" r="3.2"/>
+<circle cx="5.0" cy="35.0" r="3.2"/>
+<circle cx="15.0" cy="35.0" r="3.2"/>
+<circle cx="25.0" cy="35.0" r="3.2"/>
+<circle cx="35.0" cy="35.0" r="3.2"/>
+<circle cx="45.0" cy="35.0" r="3.2"/>
+<circle cx="55.0" cy="35.0" r="3.2"/>
+<circle cx="65.0" cy="35.0" r="3.2"/>
+<circle cx="75.0" cy="35.0" r="3.2"/>
+<circle cx="85.0" cy="35.0" r="3.2"/>
+<circle cx="95.0" cy="35.0" r="3.2"/>
+<circle cx="105.0" cy="35.0" r="3.2"/>
+<circle cx="115.0" cy="35.0" r="3.2"/>
+<circle cx="125.0" cy="35.0" r="3.2"/>
+<circle cx="135.0" cy="35.0" r="3.2"/>
+<circle cx="145.0" cy="35.0" r="3.2"/>
+<circle cx="155.0" cy="35.0" r="3.2"/>
+<circle cx="165.0" cy="35.0" r="3.2"/>
+<circle cx="175.0" cy="35.0" r="3.2"/>
+<circle cx="185.0" cy="35.0" r="3.2"/>
+<circle cx="195.0" cy="35.0" r="3.2"/>
+<circle cx="205.0" cy="35.0" r="3.2"/>
+<circle cx="215.0" cy="35.0" r="3.2"/>
+<circle cx="225.0" cy="35.0" r="3.2"/>
+<circle cx="235.0" cy="35.0" r="3.2"/>
+<circle cx="245.0" cy="35.0" r="3.2"/>
+<circle cx="5.0" cy="45.0" r="3.2"/>
+<circle cx="15.0" cy="45.0" r="3.2"/>
+<circle cx="25.0" cy="45.0" r="3.2"/>
+<circle cx="35.0" cy="45.0" r="3.2"/>
+<circle cx="45.0" cy="45.0" r="3.2"/>
+<circle cx="55.0" cy="45.0" r="3.2"/>
+<circle cx="65.0" cy="45.0" r="3.2"/>
+<circle cx="75.0" cy="45.0" r="3.2"/>
+<circle cx="85.0" cy="45.0" r="3.2"/>
+<circle cx="95.0" cy="45.0" r="3.2"/>
+<circle cx="105.0" cy="45.0" r="3.2"/>
+<circle cx="115.0" cy="45.0" r="3.2"/>
+<circle cx="125.0" cy="45.0" r="3.2"/>
+<circle cx="135.0" cy="45.0" r="3.2"/>
+<circle cx="145.0" cy="45.0" r="3.2"/>
+<circle cx="155.0" cy="45.0" r="3.2"/>
+<circle cx="165.0" cy="45.0" r="3.2"/>
+<circle cx="175.0" cy="45.0" r="3.2"/>
+<circle cx="185.0" cy="45.0" r="3.2"/>
+<circle cx="195.0" cy="45.0" r="3.2"/>
+<circle cx="205.0" cy="45.0" r="3.2"/>
+<circle cx="215.0" cy="45.0" r="3.2"/>
+<circle cx="225.0" cy="45.0" r="3.2"/>
+<circle cx="235.0" cy="45.0" r="3.2"/>
+<circle cx="245.0" cy="45.0" r="3.2"/>
+<circle cx="5.0" cy="55.0" r="3.2"/>
+<circle cx="15.0" cy="55.0" r="3.2"/>
+<circle cx="25.0" cy="55.0" r="3.2"/>
+<circle cx="35.0" cy="55.0" r="3.2"/>
+<circle cx="45.0" cy="55.0" r="3.2"/>
+<circle cx="55.0" cy="55.0" r="3.2"/>
+<circle cx="65.0" cy="55.0" r="3.2"/>
+<circle cx="75.0" cy="55.0" r="3.2"/>
+<circle cx="85.0" cy="55.0" r="3.2"/>
+<circle cx="95.0" cy="55.0" r="3.2"/>
+<circle cx="105.0" cy="55.0" r="3.2"/>
+<circle cx="115.0" cy="55.0" r="3.2"/>
+<circle cx="125.0" cy="55.0" r="3.2"/>
+<circle cx="135.0" cy="55.0" r="3.2"/>
+<circle cx="145.0" cy="55.0" r="3.2"/>
+<circle cx="155.0" cy="55.0" r="3.2"/>
+<circle cx="165.0" cy="55.0" r="3.2"/>
+<circle cx="175.0" cy="55.0" r="3.2"/>
+<circle cx="185.0" cy="55.0" r="3.2"/>
+<circle cx="195.0" cy="55.0" r="3.2"/>
+<circle cx="205.0" cy="55.0" r="3.2"/>
+<circle cx="215.0" cy="55.0" r="3.2"/>
+<circle cx="225.0" cy="55.0" r="3.2"/>
+<circle cx="235.0" cy="55.0" r="3.2"/>
+<circle cx="245.0" cy="55.0" r="3.2"/>
+<circle cx="5.0" cy="65.0" r="3.2"/>
+<circle cx="15.0" cy="65.0" r="3.2"/>
+<circle cx="25.0" cy="65.0" r="3.2"/>
+<circle cx="35.0" cy="65.0" r="3.2"/>
+<circle cx="45.0" cy="65.0" r="3.2"/>
+<circle cx="55.0" cy="65.0" r="3.2"/>
+<circle cx="65.0" cy="65.0" r="3.2"/>
+<circle cx="75.0" cy="65.0" r="3.2"/>
+<circle cx="85.0" cy="65.0" r="3.2"/>
+<circle cx="95.0" cy="65.0" r="3.2"/>
+<circle cx="105.0" cy="65.0" r="3.2"/>
+<circle cx="115.0" cy="65.0" r="3.2"/>
+<circle cx="125.0" cy="65.0" r="3.2"/>
+<circle cx="135.0" cy="65.0" r="3.2"/>
+<circle cx="145.0" cy="65.0" r="3.2"/>
+<circle cx="155.0" cy="65.0" r="3.2"/>
+<circle cx="165.0" cy="65.0" r="3.2"/>
+<circle cx="175.0" cy="65.0" r="3.2"/>
+<circle cx="185.0" cy="65.0" r="3.2"/>
+<circle cx="195.0" cy="65.0" r="3.2"/>
+<circle cx="205.0" cy="65.0" r="3.2"/>
+<circle cx="215.0" cy="65.0" r="3.2"/>
+<circle cx="225.0" cy="65.0" r="3.2"/>
+<circle cx="235.0" cy="65.0" r="3.2"/>
+<circle cx="245.0" cy="65.0" r="3.2"/>
+<circle cx="5.0" cy="75.0" r="3.2"/>
+<circle cx="15.0" cy="75.0" r="3.2"/>
+<circle cx="25.0" cy="75.0" r="3.2"/>
+<circle cx="35.0" cy="75.0" r="3.2"/>
+<circle cx="45.0" cy="75.0" r="3.2"/>
+<circle cx="55.0" cy="75.0" r="3.2"/>
+<circle cx="65.0" cy="75.0" r="3.2"/>
+<circle cx="75.0" cy="75.0" r="3.2"/>
+<circle cx="85.0" cy="75.0" r="3.2"/>
+<circle cx="95.0" cy="75.0" r="3.2"/>
+<circle cx="105.0" cy="75.0" r="3.2"/>
+<circle cx="115.0" cy="75.0" r="3.2"/>
+<circle cx="125.0" cy="75.0" r="3.2"/>
+<circle cx="135.0" cy="75.0" r="3.2"/>
+<circle cx="145.0" cy="75.0" r="3.2"/>
+<circle cx="155.0" cy="75.0" r="3.2"/>
+<circle cx="165.0" cy="75.0" r="3.2"/>
+<circle cx="175.0" cy="75.0" r="3.2"/>
+<circle cx="185.0" cy="75.0" r="3.2"/>
+<circle cx="195.0" cy="75.0" r="3.2"/>
+<circle cx="205.0" cy="75.0" r="3.2"/>
+<circle cx="215.0" cy="75.0" r="3.2"/>
+<circle cx="225.0" cy="75.0" r="3.2"/>
+<circle cx="235.0" cy="75.0" r="3.2"/>
+<circle cx="245.0" cy="75.0" r="3.2"/>
+<circle cx="5.0" cy="85.0" r="3.2"/>
+<circle cx="15.0" cy="85.0" r="3.2"/>
+<circle cx="25.0" cy="85.0" r="3.2"/>
+<circle cx="35.0" cy="85.0" r="3.2"/>
+<circle cx="45.0" cy="85.0" r="3.2"/>
+<circle cx="55.0" cy="85.0" r="3.2"/>
+<circle cx="65.0" cy="85.0" r="3.2"/>
+<circle cx="75.0" cy="85.0" r="3.2"/>
+<circle cx="85.0" cy="85.0" r="3.2"/>
+<circle cx="95.0" cy="85.0" r="3.2"/>
+<circle cx="105.0" cy="85.0" r="3.2"/>
+<circle cx="115.0" cy="85.0" r="3.2"/>
+<circle cx="125.0" cy="85.0" r="3.2"/>
+<circle cx="135.0" cy="85.0" r="3.2"/>
+<circle cx="145.0" cy="85.0" r="3.2"/>
+<circle cx="155.0" cy="85.0" r="3.2"/>
+<circle cx="165.0" cy="85.0" r="3.2"/>
+<circle cx="175.0" cy="85.0" r="3.2"/>
+<circle cx="185.0" cy="85.0" r="3.2"/>
+<circle cx="195.0" cy="85.0" r="3.2"/>
+<circle cx="205.0" cy="85.0" r="3.2"/>
+<circle cx="215.0" cy="85.0" r="3.2"/>
+<circle cx="225.0" cy="85.0" r="3.2"/>
+<circle cx="235.0" cy="85.0" r="3.2"/>
+<circle cx="245.0" cy="85.0" r="3.2"/>
+<circle cx="5.0" cy="95.0" r="3.2"/>
+<circle cx="15.0" cy="95.0" r="3.2"/>
+<circle cx="25.0" cy="95.0" r="3.2"/>
+<circle cx="35.0" cy="95.0" r="3.2"/>
+<circle cx="45.0" cy="95.0" r="3.2"/>
+<circle cx="55.0" cy="95.0" r="3.2"/>
+<circle cx="65.0" cy="95.0" r="3.2"/>
+<circle cx="75.0" cy="95.0" r="3.2"/>
+<circle cx="85.0" cy="95.0" r="3.2"/>
+<circle cx="95.0" cy="95.0" r="3.2"/>
+<circle cx="105.0" cy="95.0" r="3.2"/>
+<circle cx="115.0" cy="95.0" r="3.2"/>
+<circle cx="125.0" cy="95.0" r="3.2"/>
+<circle cx="135.0" cy="95.0" r="3.2"/>
+<circle cx="145.0" cy="95.0" r="3.2"/>
+<circle cx="155.0" cy="95.0" r="3.2"/>
+<circle cx="165.0" cy="95.0" r="3.2"/>
+<circle cx="175.0" cy="95.0" r="3.2"/>
+<circle cx="185.0" cy="95.0" r="3.2"/>
+<circle cx="195.0" cy="95.0" r="3.2"/>
+<circle cx="205.0" cy="95.0" r="3.2"/>
+<circle cx="215.0" cy="95.0" r="3.2"/>
+<circle cx="225.0" cy="95.0" r="3.2"/>
+<circle cx="235.0" cy="95.0" r="3.2"/>
+<circle cx="245.0" cy="95.0" r="3.2"/>
+<circle cx="5.0" cy="105.0" r="3.2"/>
+<circle cx="15.0" cy="105.0" r="3.2"/>
+<circle cx="25.0" cy="105.0" r="3.2"/>
+<circle cx="35.0" cy="105.0" r="3.2"/>
+<circle cx="45.0" cy="105.0" r="3.2"/>
+<circle cx="55.0" cy="105.0" r="3.2"/>
+<circle cx="65.0" cy="105.0" r="3.2"/>
+<circle cx="75.0" cy="105.0" r="3.2"/>
+<circle cx="85.0" cy="105.0" r="3.2"/>
+<circle cx="95.0" cy="105.0" r="3.2"/>
+<circle cx="105.0" cy="105.0" r="3.2"/>
+<circle cx="115.0" cy="105.0" r="3.2"/>
+<circle cx="125.0" cy="105.0" r="3.2"/>
+<circle cx="135.0" cy="105.0" r="3.2"/>
+<circle cx="145.0" cy="105.0" r="3.2"/>
+<circle cx="155.0" cy="105.0" r="3.2"/>
+<circle cx="165.0" cy="105.0" r="3.2"/>
+<circle cx="175.0" cy="105.0" r="3.2"/>
+<circle cx="185.0" cy="105.0" r="3.2"/>
+<circle cx="195.0" cy="105.0" r="3.2"/>
+<circle cx="205.0" cy="105.0" r="3.2"/>
+<circle cx="215.0" cy="105.0" r="3.2"/>
+<circle cx="225.0" cy="105.0" r="3.2"/>
+<circle cx="235.0" cy="105.0" r="3.2"/>
+<circle cx="245.0" cy="105.0" r="3.2"/>
+<circle cx="5.0" cy="115.0" r="3.2"/>
+<circle cx="15.0" cy="115.0" r="3.2"/>
+<circle cx="25.0" cy="115.0" r="3.2"/>
+<circle cx="35.0" cy="115.0" r="3.2"/>
+<circle cx="45.0" cy="115.0" r="3.2"/>
+<circle cx="55.0" cy="115.0" r="3.2"/>
+<circle cx="65.0" cy="115.0" r="3.2"/>
+<circle cx="75.0" cy="115.0" r="3.2"/>
+<circle cx="85.0" cy="115.0" r="3.2"/>
+<circle cx="95.0" cy="115.0" r="3.2"/>
+<circle cx="105.0" cy="115.0" r="3.2"/>
+<circle cx="115.0" cy="115.0" r="3.2"/>
+<circle cx="125.0" cy="115.0" r="3.2"/>
+<circle cx="135.0" cy="115.0" r="3.2"/>
+<circle cx="145.0" cy="115.0" r="3.2"/>
+<circle cx="155.0" cy="115.0" r="3.2"/>
+<circle cx="165.0" cy="115.0" r="3.2"/>
+<circle cx="175.0" cy="115.0" r="3.2"/>
+<circle cx="185.0" cy="115.0" r="3.2"/>
+<circle cx="195.0" cy="115.0" r="3.2"/>
+<circle cx="205.0" cy="115.0" r="3.2"/>
+<circle cx="215.0" cy="115.0" r="3.2"/>
+<circle cx="225.0" cy="115.0" r="3.2"/>
+<circle cx="235.0" cy="115.0" r="3.2"/>
+<circle cx="245.0" cy="115.0" r="3.2"/>
+<circle cx="5.0" cy="125.0" r="3.2"/>
+<circle cx="15.0" cy="125.0" r="3.2"/>
+<circle cx="25.0" cy="125.0" r="3.2"/>
+<circle cx="35.0" cy="125.0" r="3.2"/>
+<circle cx="45.0" cy="125.0" r="3.2"/>
+<circle cx="55.0" cy="125.0" r="3.2"/>
+<circle cx="65.0" cy="125.0" r="3.2"/>
+<circle cx="75.0" cy="125.0" r="3.2"/>
+<circle cx="85.0" cy="125.0" r="3.2"/>
+<circle cx="95.0" cy="125.0" r="3.2"/>
+<circle cx="105.0" cy="125.0" r="3.2"/>
+<circle cx="115.0" cy="125.0" r="3.2"/>
+<circle cx="125.0" cy="125.0" r="3.2"/>
+<circle cx="135.0" cy="125.0" r="3.2"/>
+<circle cx="145.0" cy="125.0" r="3.2"/>
+<circle cx="155.0" cy="125.0" r="3.2"/>
+<circle cx="165.0" cy="125.0" r="3.2"/>
+<circle cx="175.0" cy="125.0" r="3.2"/>
+<circle cx="185.0" cy="125.0" r="3.2"/>
+<circle cx="195.0" cy="125.0" r="3.2"/>
+<circle cx="205.0" cy="125.0" r="3.2"/>
+<circle cx="215.0" cy="125.0" r="3.2"/>
+<circle cx="225.0" cy="125.0" r="3.2"/>
+<circle cx="235.0" cy="125.0" r="3.2"/>
+<circle cx="245.0" cy="125.0" r="3.2"/>
+</g>
+<g fill="#8b949e">
+<circle cx="25.0" cy="15.0" r="3.2"/>
+<circle cx="25.0" cy="25.0" r="3.2"/>
+<circle cx="25.0" cy="35.0" r="3.2"/>
+<circle cx="25.0" cy="45.0" r="3.2"/>
+<circle cx="25.0" cy="55.0" r="3.2"/>
+<circle cx="25.0" cy="65.0" r="3.2"/>
+<circle cx="25.0" cy="75.0" r="3.2"/>
+<circle cx="25.0" cy="85.0" r="3.2"/>
+<circle cx="25.0" cy="105.0" r="3.2"/>
+<circle cx="25.0" cy="115.0" r="3.2"/>
+<circle cx="35.0" cy="15.0" r="3.2"/>
+<circle cx="35.0" cy="45.0" r="3.2"/>
+<circle cx="35.0" cy="115.0" r="3.2"/>
+<circle cx="45.0" cy="15.0" r="3.2"/>
+<circle cx="45.0" cy="45.0" r="3.2"/>
+<circle cx="45.0" cy="115.0" r="3.2"/>
+<circle cx="55.0" cy="15.0" r="3.2"/>
+<circle cx="55.0" cy="45.0" r="3.2"/>
+<circle cx="55.0" cy="115.0" r="3.2"/>
+<circle cx="65.0" cy="15.0" r="3.2"/>
+<circle cx="65.0" cy="115.0" r="3.2"/>
+<circle cx="75.0" cy="15.0" r="3.2"/>
+<circle cx="75.0" cy="45.0" r="3.2"/>
+<circle cx="75.0" cy="115.0" r="3.2"/>
+<circle cx="85.0" cy="15.0" r="3.2"/>
+<circle cx="85.0" cy="45.0" r="3.2"/>
+<circle cx="85.0" cy="115.0" r="3.2"/>
+<circle cx="95.0" cy="15.0" r="3.2"/>
+<circle cx="95.0" cy="25.0" r="3.2"/>
+<circle cx="95.0" cy="35.0" r="3.2"/>
+<circle cx="95.0" cy="45.0" r="3.2"/>
+<circle cx="95.0" cy="55.0" r="3.2"/>
+<circle cx="95.0" cy="65.0" r="3.2"/>
+<circle cx="95.0" cy="85.0" r="3.2"/>
+<circle cx="95.0" cy="95.0" r="3.2"/>
+<circle cx="95.0" cy="105.0" r="3.2"/>
+<circle cx="95.0" cy="115.0" r="3.2"/>
+<circle cx="105.0" cy="15.0" r="3.2"/>
+<circle cx="105.0" cy="85.0" r="3.2"/>
+<circle cx="105.0" cy="115.0" r="3.2"/>
+<circle cx="115.0" cy="15.0" r="3.2"/>
+<circle cx="115.0" cy="85.0" r="3.2"/>
+<circle cx="115.0" cy="115.0" r="3.2"/>
+<circle cx="125.0" cy="15.0" r="3.2"/>
+<circle cx="125.0" cy="85.0" r="3.2"/>
+<circle cx="125.0" cy="115.0" r="3.2"/>
+<circle cx="135.0" cy="15.0" r="3.2"/>
+<circle cx="135.0" cy="115.0" r="3.2"/>
+<circle cx="145.0" cy="15.0" r="3.2"/>
+<circle cx="145.0" cy="85.0" r="3.2"/>
+<circle cx="145.0" cy="115.0" r="3.2"/>
+<circle cx="155.0" cy="15.0" r="3.2"/>
+<circle cx="155.0" cy="85.0" r="3.2"/>
+<circle cx="155.0" cy="115.0" r="3.2"/>
+<circle cx="165.0" cy="15.0" r="3.2"/>
+<circle cx="165.0" cy="25.0" r="3.2"/>
+<circle cx="165.0" cy="35.0" r="3.2"/>
+<circle cx="165.0" cy="55.0" r="3.2"/>
+<circle cx="165.0" cy="65.0" r="3.2"/>
+<circle cx="165.0" cy="75.0" r="3.2"/>
+<circle cx="165.0" cy="85.0" r="3.2"/>
+<circle cx="165.0" cy="95.0" r="3.2"/>
+<circle cx="165.0" cy="105.0" r="3.2"/>
+<circle cx="165.0" cy="115.0" r="3.2"/>
+<circle cx="175.0" cy="15.0" r="3.2"/>
+<circle cx="175.0" cy="85.0" r="3.2"/>
+<circle cx="175.0" cy="115.0" r="3.2"/>
+<circle cx="185.0" cy="15.0" r="3.2"/>
+<circle cx="185.0" cy="85.0" r="3.2"/>
+<circle cx="185.0" cy="115.0" r="3.2"/>
+<circle cx="195.0" cy="15.0" r="3.2"/>
+<circle cx="195.0" cy="115.0" r="3.2"/>
+<circle cx="205.0" cy="15.0" r="3.2"/>
+<circle cx="205.0" cy="85.0" r="3.2"/>
+<circle cx="205.0" cy="115.0" r="3.2"/>
+<circle cx="215.0" cy="15.0" r="3.2"/>
+<circle cx="215.0" cy="85.0" r="3.2"/>
+<circle cx="215.0" cy="115.0" r="3.2"/>
+<circle cx="225.0" cy="15.0" r="3.2"/>
+<circle cx="225.0" cy="25.0" r="3.2"/>
+<circle cx="225.0" cy="35.0" r="3.2"/>
+<circle cx="225.0" cy="45.0" r="3.2"/>
+<circle cx="225.0" cy="55.0" r="3.2"/>
+<circle cx="225.0" cy="65.0" r="3.2"/>
+<circle cx="225.0" cy="75.0" r="3.2"/>
+<circle cx="225.0" cy="85.0" r="3.2"/>
+<circle cx="225.0" cy="95.0" r="3.2"/>
+<circle cx="225.0" cy="105.0" r="3.2"/>
+<circle cx="225.0" cy="115.0" r="3.2"/>
+</g>
+<circle cx="15.0" cy="95.0" r="3.2" fill="#fbb13c" style="animation:step0 12s linear infinite"/>
+<circle cx="25.0" cy="95.0" r="3.2" fill="#faaa3c" style="animation:step1 12s linear infinite"/>
+<circle cx="35.0" cy="95.0" r="3.2" fill="#faa23c" style="animation:step2 12s linear infinite"/>
+<circle cx="45.0" cy="95.0" r="3.2" fill="#f99b3c" style="animation:step3 12s linear infinite"/>
+<circle cx="55.0" cy="95.0" r="3.2" fill="#f9933b" style="animation:step4 12s linear infinite"/>
+<circle cx="55.0" cy="85.0" r="3.2" fill="#f88c3b" style="animation:step5 12s linear infinite"/>
+<circle cx="55.0" cy="75.0" r="3.2" fill="#f7853b" style="animation:step6 12s linear infinite"/>
+<circle cx="65.0" cy="75.0" r="3.2" fill="#f67d3d" style="animation:step7 12s linear infinite"/>
+<circle cx="75.0" cy="75.0" r="3.2" fill="#f57542" style="animation:step8 12s linear infinite"/>
+<circle cx="85.0" cy="75.0" r="3.2" fill="#f46e47" style="animation:step9 12s linear infinite"/>
+<circle cx="95.0" cy="75.0" r="3.2" fill="#f2664c" style="animation:step10 12s linear infinite"/>
+<circle cx="105.0" cy="75.0" r="3.2" fill="#f15e51" style="animation:step11 12s linear infinite"/>
+<circle cx="115.0" cy="75.0" r="3.2" fill="#ef5756" style="animation:step12 12s linear infinite"/>
+<circle cx="125.0" cy="75.0" r="3.2" fill="#ee4f5b" style="animation:step13 12s linear infinite"/>
+<circle cx="125.0" cy="65.0" r="3.2" fill="#e84b61" style="animation:step14 12s linear infinite"/>
+<circle cx="125.0" cy="55.0" r="3.2" fill="#e34766" style="animation:step15 12s linear infinite"/>
+<circle cx="125.0" cy="45.0" r="3.2" fill="#dd436c" style="animation:step16 12s linear infinite"/>
+<circle cx="135.0" cy="45.0" r="3.2" fill="#d73f71" style="animation:step17 12s linear infinite"/>
+<circle cx="145.0" cy="45.0" r="3.2" fill="#d23b77" style="animation:step18 12s linear infinite"/>
+<circle cx="155.0" cy="45.0" r="3.2" fill="#cc377c" style="animation:step19 12s linear infinite"/>
+<circle cx="165.0" cy="45.0" r="3.2" fill="#c53683" style="animation:step20 12s linear infinite"/>
+<circle cx="175.0" cy="45.0" r="3.2" fill="#be378a" style="animation:step21 12s linear infinite"/>
+<circle cx="185.0" cy="45.0" r="3.2" fill="#b73992" style="animation:step22 12s linear infinite"/>
+<circle cx="195.0" cy="45.0" r="3.2" fill="#b03a99" style="animation:step23 12s linear infinite"/>
+<circle cx="205.0" cy="45.0" r="3.2" fill="#a93ca1" style="animation:step24 12s linear infinite"/>
+<circle cx="205.0" cy="55.0" r="3.2" fill="#a23da8" style="animation:step25 12s linear infinite"/>
+<circle cx="205.0" cy="65.0" r="3.2" fill="#9b3fb0" style="animation:step26 12s linear infinite"/>
+<circle cx="15.0" cy="95.0" r="4.2" class="walker" fill="#fbb13c" stroke="#f7813b" stroke-width=".8" opacity="0"/>
+<circle cx="205.0" cy="65.0" r="3.2" class="arrival" fill="none" stroke="#9b3fb0" stroke-width="1" opacity="0"/>
+</svg>
